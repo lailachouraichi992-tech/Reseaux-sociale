@@ -15,7 +15,7 @@ body{
 
 #right-section{
     
-   width: 1190PX;
+    width: 1190PX;
     height: 60PX;
     padding: 40PX;
     color: black;
@@ -68,27 +68,6 @@ body{
     text-align: 30PX;
 }
 
-.mid-section{
-    
-    width: 180PX;
-    height: 100PX;
-    color: bisque;
-    padding-top: 100PX;
-    padding-bottom: 40PX;
-    box-shadow: grey 5PX  5PX;
-    font-size: 30PX;
-    margin-top: 80PX;
-    margin-bottom: 60PX;
-    padding-left: 30PX;
-    padding-right: 10PX;
-    background-color: rgb(231, 228, 228);
-    margin-left:50PX ;
-    float: inline-start;
-    float: left;
-
-
-
-}
 
 #link-D{
 
@@ -117,15 +96,34 @@ body{
 }
 
 
-#section{
-
-    width: 400PX;
-    height: 800PX ;
+.section-J{
+    
+    width: 150PX;
+    height: 900PX;
+    font-size: 30PX;
     background-color: rgb(231, 228, 228);
-    margin-right: 90PX;
+    box-shadow: grey 5PX  5PX;
+    margin-top: 100PX;
+    padding-top: 100PX;
+    float: left;
+
+
+}
+
+
+.Section-K{
+
+    width: 1000PX;
+    height: 1000PX ;
+    background-color: rgb(231, 228, 228);
     padding-bottom: 50PX;
-    margin-top: 90PX;
     box-shadow: grey 5PX 5PX 5PX 5PX;
+    float: inline-end;
+    margin-right: 80PX;
+    text-align: right;
+    margin-top: 80PX;
+
+
 
        
 
@@ -171,18 +169,7 @@ body{
 }
 
 
-#section-2{
-    
-  width:  260PX;
-  height: 500PX;
-  border: solid 10PX rgb(135, 130, 130) ;
-  border-radius: 40PX 50PX ;
-  margin-top: 10PX;
-  margin-bottom: 50PX;
-  margin-left: 40PX;
 
-   
-}
 
 
 #section-3{
@@ -191,8 +178,7 @@ body{
   height: 500PX;
   border: solid 10PX rgb(135, 130, 130) ;
   border-radius: 40PX 50PX ;
-  margin-top: 30PX;
-  margin-bottom: 100PX;
+  margin-top: 10PX;
   margin-left: 40PX;
 
 
@@ -206,8 +192,7 @@ body{
   height: 500PX;
   border: solid 10PX rgb(135, 130, 130) ;
   border-radius: 40PX 50PX ;
-  margin-top: 30PX;
-  margin-bottom: 100PX;
+  margin-top: 10PX;
   margin-left: 50PX;
     margin-right: 20PX;
 
@@ -360,14 +345,42 @@ body{
 
 }
 
+#ajouterCommunautes{
+background-color: gainsboro;
+    border-radius: 30PX 30PX;
+    padding-left: 80px;
+    padding-right: 80PX;
+    color: black;
+    font-size: 20PX;
+    margin-top: 10PX;
+    margin-bottom: 10PX;
+    margin-left: 50PX;
+}
 
-.last-button{
+
+.supprimerCommunautes{
     
     background-color: gainsboro;
     border-radius: 30PX 30PX;
-    padding: 20PX 20PX;
-    padding-left: 30px;
-    padding-right: 30PX;
+    padding-left: 80px;
+    padding-right: 80PX;
+    color: black;
+    font-size: 20PX;
+    margin-top: 10PX;
+    margin-bottom: 10PX;
+    margin-left: 50PX;
+
+  
+
+}
+
+
+
+#supprimerCommunautes{
+    
+    border-radius: 30PX 30PX;
+    padding-left: 80px;
+    padding-right: 80PX;
     color: black;
     font-size: 20PX;
     margin-top: 10PX;

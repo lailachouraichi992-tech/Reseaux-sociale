@@ -17,15 +17,14 @@ export default function Message() {
      <input className="First-input" type="text" placeholder="text" />
 
         </div>
-<div id="mid-section">
+<div className="Section-Y">
    
-<Link id="link-D" to="/accueil"> <i className="ri-home-line">accueil</i> </Link> <br /> <br />
-  <Link id="link-D" to="/communautes"> <i className="ri-group-line">communautes</i> </Link>  <br /> <br />
-  <Link id="link-D" to="/message">  <i className="ri-chat-search-line">message</i> </Link>  <br /> <br />
-  <Link id="link-D" to="/notifications"> <i className="ri-home-line">notifications</i> </Link> <br /> <br />
-  <Link id="link-D" to="/profil">  <i className="ri-user-line">profil</i> </Link>
-
-
+  <Link className="icone-C" to="/accueil"> <i className="ri-home-line"></i> </Link> <br />
+  <Link className="icone-C" to="/communautes"> <i className="ri-group-line"></i> </Link> <br />
+  <Link className="icone-C" to="/message"> <i className="ri-chat-2-line"></i> </Link> <br />
+  <Link className="icone-C" to="/notifications">  <i className="ri-notification-line"></i> </Link> <br />
+  <Link className="icone-C" to="/profil"> <i className="ri-user-line"></i> </Link> <br />
+      
 </div>
 
 
@@ -40,7 +39,7 @@ export default function Message() {
 
 
       
-  <div className="section">
+  <div className="Section-A">
       <img className="img-B"
         src="/img/amie/homme-gai-tenant-icone-facebook_53876-71093.avif"
         alt="bright image1"
@@ -54,10 +53,7 @@ export default function Message() {
 
         <hr />
       
-  
-  
-      
-  
+
       <img className="img-B"
         src="/img/amie/homme-gai-tenant-icone-facebook_53876-71093.avif"
         alt="bright image1"
@@ -68,9 +64,7 @@ export default function Message() {
 
         <hr />
       
-
- 
-
+      
       <img className="img-B"
         src="/img/amie/homme-gai-tenant-icone-facebook_53876-71093.avif"
         alt="bright image1"

@@ -78,12 +78,25 @@ body{
     text-align: center;
 }
 
+i{
 
-#BOX-2{
+    color: black;
+    display: inline-block;
+    margin-left: 60PX;
+    margin-bottom: 10PX;
+    margin-top: 70PX;
+    text-align: left;
+
+
+}
+
+
+
+
+#BOX-1{
     
-    width: 180PX;
-    height: 4500PX ;
-    color: rgba(200, 129, 42, 0.724);
+    width: 80PX;
+    height: 2500PX ;
     padding-top: 490PX;
     padding-bottom: 40PX;
     box-shadow: grey 5PX  5PX;
@@ -95,7 +108,7 @@ body{
     background-color: rgb(231, 228, 228);
     margin-left:50PX ;
     float: inline-start;
-    float: left;
+    margin-left: 5PX;
 
 }
 

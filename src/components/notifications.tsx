@@ -7,10 +7,7 @@ export default function Notifications() {
     <>
 
 
-
-
     <body>
-      
     
 
 <div className="right-section">
@@ -22,19 +19,18 @@ export default function Notifications() {
         </div>
 
 
-<div className="BOX-1">
+<div className="BOX-Y">
 
+    <Link className="icone-C" to="/accueil"> <i className="ri-home-line"></i> </Link> <br /> <br />
+    <Link className="icone-C" to="/communautes"> <i className="ri-group-line"></i> </Link> <br /> <br />
+    <Link className="icone-C" to="/message"> <i className="ri-chat-2-line"></i> </Link> <br /> <br />
+    <Link className="icone-C" to="/notifications">  <i className="ri-notification-line"></i> </Link> <br /> <br />
+    <Link className="icone-C" to="/profil"> <i className="ri-user-line"></i> </Link> <br /> <br />
   
-  <Link className="link-D" to="/accueil"> <i className="ri-home-line">accueil</i> </Link> <br /> <br />
-  <Link className="link-D" to="/communautes"> <i className="ri-group-line">communautes</i> </Link>  <br /> <br />
-  <Link className="link-D" to="/message">  <i className="ri-chat-search-line">message</i> </Link>  <br /> <br />
-  <Link className="link-D" to="/notifications"> <i className="ri-home-line">notifications</i> </Link> <br /> <br />
-  <Link className="link-D" to="/profil">  <i className="ri-user-line">profil</i> </Link>
-
 
 </div>
 
-<div id="BOX">
+<div className="BOX">
   
 
       <img className="img-B"
@@ -138,7 +134,7 @@ export default function Notifications() {
 
          <h1 className="Last-title"> CHOURAICHI LAILA</h1>
         <p className="First-p">  Suiver Youtub  </p>
-        <p id="Second-p"> Sur : <Link to="https://www.youtube.com/feed/you">https://www.youtube.com/feed/you</Link> </p>
+        <p id="Second-p"> Sur : <Link to="https://www.youtube.com/@lailachouraichi4579">https://www.youtube.com/@lailachouraichi4579</Link> </p>
 
 
      

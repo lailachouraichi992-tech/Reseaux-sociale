@@ -66,42 +66,65 @@ body{
 
 }
 
-.right-section{
+
+
+.icone-C{
+
+   
+    float: right;
+    padding-left: 10PX;
+    padding-right: 30PX;
+
     
-    width: 1200PX;
-    height: 100PX;
-    padding: 40PX;
-    color: black;
-    column-count: initial;
-    font-size: 30PX;
-    margin-top: 10PX;
-    margin-left: 35PX;
-    margin-right: 10PX;
-    box-shadow: grey 5PX  5PX;
-    background-color: rgb(231, 228, 228);
-    padding-left:50PX ;
-    padding-top:10PX ;
-    padding-bottom:30PX ;
-
-
 
 
 }
 
 
+.Section-Y{
+    
+    width: 80PX;
+    height: 700PX ;
+    padding-top: 90PX;
+    padding-bottom: 40PX;
+    box-shadow: grey 5PX  5PX;
+    font-size: 30PX;
+    margin-top: 180PX;
+    margin-bottom: 70PX;
+    padding-left: 30PX;
+    float: inline-start;
+
+    padding-right: 10PX;
+    background-color: rgb(231, 228, 228);
+    margin-left: none ;
+
+}
+
+
+.Section-A{
+  
+    width: 1000PX;
+    height: 760PX ;
+    background-color: rgb(231, 228, 228);
+    box-shadow: grey 5PX 5PX 5PX 5PX;
+    float: inline-end;
+    float: right;
+
+
+}
 
 
 .first-button{
 
     display: inline-flex;
-    margin-right: 90PX;
-    padding: 10PX 10PX;
-    padding-left: 40PX;
-    padding-right: 40PX;
-    border-radius: 30PX 40PX;
-    margin-left: 150PX;
-    margin-top: 40PX;
-    margin-bottom: 70PX;
+            float: inline-start;
+        margin-left: 180PX;
+        
+
+
+    float: left;
+    margin-top: 6PX;
+  
     
     
 
@@ -109,16 +132,13 @@ body{
 
 .Second-button{
     display: inline-flex;
-    padding-left:200PX ;
-    margin-right: 90PX;
-    padding: 10PX 10PX;
-    padding-left: 40PX;
-    padding-right: 40PX;
-    border-radius: 30PX 40PX;
-    margin-left: 90PX;
-    margin-top: 40PX;
-    margin-bottom: 70PX;
-    border: black 2PX solid;
+        float: inline-end;
+            float: right;
+
+            margin-top: 6PX;
+
+
+    
     
     
     
@@ -207,9 +227,9 @@ body{
 
    hr{
        
-      width: 900PX;
-      height: 3px;   
-      background: black; 
+      width:700PX;
+      height: 6px;   
+      background: rgb(226, 71, 71); 
       margin-top: 50PX;
       margin-bottom: 50PX;
 

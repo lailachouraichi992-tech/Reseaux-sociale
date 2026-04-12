@@ -69,27 +69,50 @@ body{
 }
 
 
-.BOX-1{
-    
-    width: 180PX;
-    height: 1810PX ;
-    color: bisque;
-    padding-top: 490PX;
-    padding-bottom: 40PX;
-    box-shadow: grey 5PX  5PX;
-    font-size: 30PX;
-    margin-top: 80PX;
-    margin-bottom: 70PX;
+
+
+
+
+#BOX-C{
+    color: black;
+    text-align: center;
+    margin-top: 30PX;
     padding-left: 30PX;
-    padding-right: 10PX;
+    padding-right: 30PX;
+    padding-top: 200PX;
+    background-attachment: fixed;
+}
+
+
+
+.BOX-Y{
+    
+    width: 150PX;
+    height: 2610PX;
+    font-size: 30PX;
     background-color: rgb(231, 228, 228);
-    margin-left:50PX ;
-    float: inline-start;
+    box-shadow: grey 5PX  5PX;
+    margin-top: 100PX;
+    padding-top: 100PX;
     float: left;
+}
 
 
+.BOX{
+
+   
+    width: 1000PX;
+    height: 2700PX ;
+    background-color: rgb(231, 228, 228);
+    padding-bottom: 50PX;
+    box-shadow: grey 5PX 5PX 5PX 5PX;
+    margin-right: 80PX;
+    text-align: right;
+    margin-top: 80PX;
+       
 
 }
+
 
 .link-D{
 
@@ -134,19 +157,6 @@ body{
 
 
 
-#BOX{
-
-    width: 1000PX;
-    height: 2400PX;
-    background-color: rgb(231, 228, 228);
-    margin-left: 350PX;
-    margin-right: 60PX;
-    margin-top: 90PX;
-    box-shadow: grey 5PX 5PX 5PX 5PX;
-
-       
-
-}
 
 .Last-title{
         

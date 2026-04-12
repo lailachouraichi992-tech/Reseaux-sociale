@@ -16,22 +16,23 @@ body{
 
 
 
-.right-section{
+.Left-section{
        
-    
-    width: 1200PX;
-    height: 60PX;
+  
+    width: 900PX;
+    height: 900PX;
     padding: 40PX;
     color: black;
     column-count: initial;
     font-size: 30PX;
-    margin-top: 50PX;
-    margin-left: 30PX;
-    margin-right: 30PX;
-    box-shadow: grey 5PX  5PX;
+    box-shadow: grey 25PX  25PX;
     background-color: rgb(231, 228, 228);
+    padding-left:50PX ;
+    margin-left:250PX ;
+    margin-top: 10PX;
     padding-top:30PX ;
     padding-bottom:30PX ;
+    margin-left: 5PX;
     
 }
 
@@ -74,32 +75,44 @@ body{
 }
 
 
-#mid-section{
-  
-    width: 180PX;
-    height: 890PX ;
-    color: bisque;
-    padding-top: 400PX;
-    padding-bottom: 50PX;
-    box-shadow: grey 5PX  5PX;
+.section-Z{
+    
+    width: 150PX;
+    height: 1200PX;
+    margin-top: 120PX;
     font-size: 30PX;
-    margin-top: 80PX;
-    margin-bottom: 70PX;
-    padding-left: 30PX;
-    padding-right: 10PX;
     background-color: rgb(231, 228, 228);
-    margin-left:50PX ;
-    float: inline-start;
+    box-shadow: grey 5PX  5PX;
+    padding-top:90PX ;
+    padding-bottom:90PX ;
+    gap: 90PX;
     float: left;
+
 
 }
 
-#link-D{
+
+#BOX{
+
+    width: 900PX;
+    height: 1400PX ;
+    background-color: rgb(231, 228, 228);
+    margin-right: 80PX;
+    padding-bottom: 50PX;
+    box-shadow: grey 5PX 5PX 5PX 5PX;
+    float: inline-end;
+    float: right;
+
+
+}
+
+
+#icone-1{
 
     color: black;
     text-align: center;
     margin-top: 90PX;
-    padding-top: 200PX;
+    padding-top: 50PX;
     padding-left: 5PX;
     padding-right: 30PX;
     background-attachment: fixed;
@@ -126,35 +139,19 @@ body{
 }
 
 
-#section{
 
-    width: 1000PX;
-    height: 1280PX ;
-    background-color: rgb(231, 228, 228);
-    margin-left: 350PX;
-    margin-right: 60PX;
-    padding-bottom: 50PX;
-    margin-top: 90PX;
-    box-shadow: grey 5PX 5PX 5PX 5PX;
-
-       
-
-}
-
-
-.first-title{
+#first-title{
         
     color: black;
     font-size: 20PX;
-    float: left;
-    margin-left: 200PX;
+    margin-left: 90PX;
     margin-top: 90PX;
 
     
 }
 
 
-.Last-title{
+#Last-title{
         
     color: black;
     font-size: 20PX;
@@ -278,7 +275,7 @@ button{
   height: 300PX;
   border: solid 10PX grey ;
   border-radius: 40PX 50PX ;
-  margin-left: 120PX;
+  margin-left: 70PX;
   margin-top: 30PX;
   margin-bottom: 50PX;
   display: inline-flex;
@@ -373,10 +370,3 @@ button{
    
 
 }
-
-
-
-
-
-
-

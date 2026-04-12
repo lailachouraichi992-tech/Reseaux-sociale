@@ -4,25 +4,75 @@ body{
     background-color: rgb(56, 54, 54);
 }
 
+#icon-1{
+
+    color: pink;
+    float: left;
+    margin-left: 60PX;
+    margin-bottom: 30PX;
+
+}
 
 
-.right-section{
+#icon-2{
+
+    color: blue;
+    display: inline-block;
+    margin-left: 60PX;
+    margin-bottom: 30PX;
+
+}
+
+
+
+
+
+i{
+
+    color: black;
+    display: inline-block;
+    margin-left: 60PX;
+    margin-bottom: 10PX;
+    margin-top: 70PX;
+
+
+}
+
+
+
+.menu{
        
     
-    width: 1200PX;
-    height: 60PX;
-    padding: 40PX;
-    color: black;
-    column-count: initial;
+    width: 150PX;
+    height: 4200PX;
+    text-align: left;
+    float: inline-start;
+    margin: 70PX;
     font-size: 30PX;
-    margin-top: 50PX;
+    margin-top: 80PX;
     margin-left: 30PX;
     margin-right: 30PX;
-
+    background-color: rgb(231, 228, 228);
     box-shadow: grey 5PX  5PX;
-    padding-top:30PX ;
+    padding-top:300PX ;
     padding-bottom:30PX ;
+    gap: 90PX;
 
+
+
+}
+
+
+#Section{
+  
+    width: 1000PX;
+    height: 1000PX ;
+    background-color: rgb(231, 228, 228);
+    margin-right: 80PX;
+    padding-bottom: 50PX;
+    margin-top: 90PX;
+    box-shadow: grey 5PX 5PX 5PX 5PX;
+    float: inline-end;
 
 
 }
@@ -81,29 +131,6 @@ body{
     margin-right: 200PX;
     color: black;
     text-align: center;
-}
-
-
-#BOX-2{
-  
-    width: 180PX;
-    height:9989PX ;
-    color: bisque;
-    padding-top: 200PX;
-    padding-bottom: 100PX;
-    box-shadow: grey 5PX  5PX;
-    font-size: 30PX;
-    margin-top: 80PX;
-    margin-bottom: 70PX;
-    padding-left: 30PX;
-    padding-right: 10PX;
-    background-color: rgb(231, 228, 228);
-    margin-left:50PX ;
-    float: inline-start;
-    float: left;
-
-
-
 }
 
 
@@ -172,12 +199,12 @@ body{
 }
 #first-title{
         
-    color: black;
+    color: rgb(138, 41, 41);
     font-size: 20PX;
     float: left;
     margin-left: 40PX;
-    margin-top: 10PX;
-    margin-bottom: 70PX;
+    margin-top: 90PX;
+    margin-bottom: 0PX;
 
 
     
@@ -197,146 +224,120 @@ body{
 
 }
 
-.icone{
+#icone{
   
-    float: left;
+    float: center;
     margin-top: 80PX;
     font-size: 25PX;
-    color: black;
-    margin-left: 160PX;
+    color: rgb(208, 17, 17);
+    margin-left: 250PX;
+
     
 
 }
 
 
-.Last-icone{
+#icone{
   
-    float: left;
+    float: center;
     margin-top: 80PX;
     font-size: 25PX;
-    color: black;
-    margin-left: 160PX;
+    color: rgb(208, 17, 17);
+    margin-left: 250PX;
+
+    
+
+}
+#icone{
+  
+    float: center;
+    margin-top: 80PX;
+    font-size: 25PX;
+    color: rgb(208, 17, 17);
+    margin-left: 250PX;
+
+    
+
+}
+#icone{
+  
+    float: center;
+    margin-top: 80PX;
+    font-size: 25PX;
+    color: rgb(208, 17, 17);
+    margin-left: 250PX;
+
     
 
 }
 
-#First-h{
+
+#share-icon{
   
-    text-align: center;
-    margin-top: 70PX;
+    float: left;
+    margin-top: 5PX;
     font-size: 25PX;
-    color: rgb(149, 145, 145);
-    margin-right: 50PX;
-    display: inline-flex;
-  
-}
-
-
-#Second-h{
-  
-    text-align: center;
-    margin-top: 90PX;
-    font-size: 25PX;
-    color: plum;
-    margin-right: 50PX;
-    display: inline-flex;
-  
-
-}
-
-
-#Last-h{
-  
-    text-align: center;
-    margin-top: 70PX;
-    font-size: 25PX;
-    color: black;
-    margin-right: 50PX;
-    display: inline-flex;
-  
-
-}
-
-
-
-
-
-
-
-#i-6{
-   
-  color: black;
-  font-size: 30PX;
-  margin-top: 10PX;
-  display: inline-flex;
+   color: black;
     margin-left: 40PX;
-        margin-bottom: 30PX;
 
-
-   
+    
 
 }
 
 
 
-#i-7{
-   
-  color: black;
-  font-size: 30PX;
-  margin-top: 10PX;
-      margin-bottom: 30PX;
-
-  display: inline-flex;
-    margin-left: 50PX;
-
-   
+#comment-icon{
+  
+    float: left;
+    margin-top: 5PX;
+    font-size: 25PX;
+   color: black;
+    margin-left: 40PX;
+    
 
 }
 
 
 
-#i-8{
-   
-  color: black;
-  font-size: 30PX;
-  margin-top: 10PX;
-  display: inline-flex;
-    margin-left: 50PX;
-        margin-bottom: 30PX;
-
-
-   
+#like-icon{
+  
+    float: left;
+    margin-top: 5PX;
+    font-size: 25PX;
+    color: black;
+    margin-left: 40PX;
+    
 
 }
 
 
-
-#i-9{
-   
-  color: black;
-  font-size: 30PX;
-  margin-top: 10PX;
-    margin-bottom: 30PX;
-
-  display: inline-flex;
-    margin-left: 50PX;
-
-   
+#send-icon{
+  
+    float: left;
+    margin-top: 5PX;
+    font-size: 25PX;
+   color: black;
+    margin-left: 40PX;
 
 }
 
 
 
 
-#img-B{
+
+
+
+
+.img-A{
     
     width:  270PX;
     height: 600PX;
     border: black solid 3PX;
     border-radius: 40PX 50PX ;
-    margin-top: 10PX;
     margin-bottom: 30PX;
     margin-left: 60PX;
+    margin-top: 10PX;
+
 
 
 

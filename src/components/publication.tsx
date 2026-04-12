@@ -18,15 +18,15 @@ export default function Publication() {
      <input className="First-input" type="text" placeholder="text" />
 
         </div>
-<div id ="BOX-2">
+<div id ="BOX-1">
  
    
-  <Link id="link-D" to="/accueil">  accueil</Link> <br /> <br />
-  <Link id="link-D" to="/communautes">  communautes</Link>  <br /> <br />
-  <Link id="link-D" to="/message">  message</Link>  <br /> <br />
-  <Link id="link-D" to="/notifications">  notifications</Link> <br /> <br />
-  <Link id="link-D" to="/profil">  profil</Link>
-
+  <Link className="icone-B" to="/accueil"> <i className="ri-home-line"></i> </Link> <br />
+  <Link className="icone-B" to="/communautes"> <i className="ri-group-line"></i> </Link> <br />
+  <Link className="icone-B" to="/message"> <i className="ri-chat-2-line"></i> </Link> <br />
+  <Link className="icone-B" to="/notifications">  <i className="ri-notification-line"></i> </Link> <br />
+  <Link className="icone-B" to="/profil"> <i className="ri-user-line"></i> </Link> <br />
+      
 </div>
 
 <div id="Box">
