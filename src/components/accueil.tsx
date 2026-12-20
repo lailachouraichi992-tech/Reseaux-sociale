@@ -25,12 +25,8 @@ export default function Accueil() {
     alert("Commenter le post");
   };
 
-  // 🔁 PARTAGE
-  const sharePost = () => {
-    alert("Revoyer le post");
-  };
-
-  // 📤 ENVOYER
+ 
+  //  🔁 PARTAGE
   const sendPost = () => {
     alert("Partager le post");
   };
@@ -48,7 +44,7 @@ export default function Accueil() {
       {/* 📌 MENU */}
       <div className="menu">
         <Link to="/accueil"> <i className="ri-home-line"></i> </Link> <br />
-        <Link to="/communautes"> <i className="ri-group-line"></i> </Link> <br />
+        <Link to="/communaute"> <i className="ri-group-line"></i> </Link> <br />
         <Link to="/message"> <i className="ri-chat-2-line"></i> </Link> <br />
         <Link to="/notifications">  <i className="ri-notification-line"></i> </Link> <br />
         <Link to="/profil"> <i className="ri-user-line"></i> </Link> <br />
@@ -84,13 +80,9 @@ export default function Accueil() {
               onClick={CommentePost}
             ></i>
 
-            <i id="share-icon"
-              className="ri-exchange-funds-line"
-              onClick={sharePost}
-            ></i>
-
+       
             <i id="send-icon"
-              className="ri-send-plane-line"
+              className="ri-share-line"
               onClick={sendPost}
             ></i>
 

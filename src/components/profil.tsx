@@ -17,7 +17,7 @@ export default function Profil() {
   // ❤️ LIKE
   const LikeImage = (id) => {
     const updatedImages = Images.map((post) =>
-      post.id === id ? { ...post, likes: post.likes + 1 } : post
+      post.id === id ? { ...post, likes: post.likes + 0 } : post
     );
     setPosts(updatedImages);
   };
@@ -28,12 +28,9 @@ export default function Profil() {
     alert("Commenter Image");
   };
 
-  // 🔁 PARTAGE
-  const ShareImage = () => {
-    alert("Transférer Image");
-  };
 
-  // 📤 ENVOYER
+
+  // 🔁 PARTAGE
   const  PartagerImage = () => {
     alert("Partager Image ");
   };
@@ -158,11 +155,7 @@ export default function Profil() {
               onClick={CommenterImage}
             ></i>
 
-            <i id="share-icon"
-              className="ri-exchange-funds-line"
-              onClick={ShareImage}
-            ></i> 
-
+           
             <i id="send-icon"
               className="ri-share-line"
               onClick={PartagerImage}

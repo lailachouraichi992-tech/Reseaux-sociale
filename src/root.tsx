@@ -1,13 +1,7 @@
-import {
-  isRouteErrorResponse,
-  Outlet,
-} from "react-router";
-
+import { isRouteErrorResponse, Outlet } from "react-router";
 import type { ReactNode } from "react";
 
 import "./app.css";
-
-// ❌ SUPPRIMÉ links + Route types (Remix uniquement)
 
 export function Layout({ children }: { children: ReactNode }) {
   return (
@@ -16,7 +10,6 @@ export function Layout({ children }: { children: ReactNode }) {
         <meta charSet="utf-8" />
         <meta name="viewport" content="width=device-width, initial-scale=1" />
 
-        {/* Google Fonts */}
         <link rel="preconnect" href="https://fonts.googleapis.com" />
         <link
           rel="preconnect"
@@ -28,16 +21,13 @@ export function Layout({ children }: { children: ReactNode }) {
           href="https://fonts.googleapis.com/css2?family=Inter:wght@100..900&display=swap"
         />
 
-        {/* Remix Icons */}
         <link
           href="https://cdn.jsdelivr.net/npm/remixicon@4.9.0/fonts/remixicon.css"
           rel="stylesheet"
         />
       </head>
 
-      <body>
-        {children}
-      </body>
+      <body>{children}</body>
     </>
   );
 }
@@ -46,7 +36,6 @@ export default function App() {
   return <Outlet />;
 }
 
-// ✅ corrigé sans Route.ErrorBoundaryProps
 export function ErrorBoundary({ error }: { error: any }) {
   let message = "Oops!";
   let details = "An unexpected error occurred.";
@@ -68,7 +57,7 @@ export function ErrorBoundary({ error }: { error: any }) {
       <h1>{message}</h1>
       <p>{details}</p>
       {stack && (
-        <pre className="w-full p-4 overflow-x-auto">
+        <pre className="w-full overflow-x-auto p-4">
           <code>{stack}</code>
         </pre>
       )}

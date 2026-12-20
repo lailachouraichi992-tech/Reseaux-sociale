@@ -1,7 +1,7 @@
 import { Routes, Route } from "react-router-dom";
 
 import Accueil from "./components/accueil";
-import Communautes from "./components/communautes";
+import Communaute from "./components/communaute";
 import Contenumultimedia from "./components/contenumultimedia";
 import Invitation from "./components/invitation";
 import Message from "./components/message";
@@ -21,7 +21,7 @@ function routes() {
       <Route path="/" element={<Accueil />} />
 
       <Route path="/accueil" element={<Accueil />} />
-      <Route path="/communautes" element={<Communautes />} />
+      <Route path="/communaute" element={<Communaute />} />
       <Route path="/contenumultimédia" element={<Contenumultimedia />} />
       <Route path="/republications" element={<Republications />} />
       <Route path="/invitation" element={<Invitation />} />

@@ -1,9 +1,9 @@
-import "../styles/communautes.css";
+import "../styles/communaute.css";
 import { Link } from "react-router";
 import { useState } from "react";
 
 
-export default function Communautes() {
+export default function Communaute() {
  // 📌 Données des posts
   const [posts, setPosts] = useState([
     { id: 1, video: "/video/video1.mp4", likes: 0 },

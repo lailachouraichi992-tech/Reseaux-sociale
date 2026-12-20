@@ -99,13 +99,14 @@ body{
 .section-J{
     
     width: 150PX;
-    height: 900PX;
+    height: 930PX;
     font-size: 30PX;
     background-color: rgb(231, 228, 228);
     box-shadow: grey 5PX  5PX;
     margin-top: 100PX;
     padding-top: 100PX;
     float: left;
+
 
 
 }

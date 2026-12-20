@@ -46,7 +46,8 @@ export default function Publication() {
                   <div>
 
 
-       <button>Modifier le profil</button>
+          <button> <Link className="link-A" to="/Profil"> Profil </Link>   </button> 
+
 
        <div className="Links"></div>
 
@@ -204,6 +205,68 @@ export default function Publication() {
 
   
     </div>
+
+
+
+
+
+    
+<div>
+      <img className="img-A"
+        src="/img/amie/homme-gai-tenant-icone-facebook_53876-71093.avif"
+        alt="bright image1"
+        />
+    </div>
+    
+    <div>
+      
+       <h3 className="first-title"> <b>CHOURAICHI LAILA</b></h3>
+      
+    </div>
+
+      <div className="continer-L">  
+
+        <p>Je suis ravi de partager avec vous mon expérience au nouveau Forum de l’Emploi Inclusif, <br /> organisé le 12/05/2027 au Palais des Congrès de Salé. 
+          Cet événement enrichissant a été une belle occasion de découvrir plusieurs ateliers <br />
+         et moments d’échange autour de l’inclusion et de l’emploi.
+Au programme :
+• Mots d’ouverture inspirants  <br />
+• Signature de la charte du collectif RSE <br />
+• Visite officielle des stands <br />
+• Workshop et échanges autour du recrutement inclusif <br />
+• Moment bien-être avec une session yoga animée par Nabda <br />
+• Pause déjeuner et networking <br />
+Ce forum a permis de rencontrer des professionnels engagés, d’échanger des idées <br />
+Et de mettre en lumière l’importance de l’inclusion dans le monde professionnel. <br /> 
+Une expérience très enrichissante et motivante pour l’avenir.</p>
+
+       
+          <img id="img-V"
+
+          src="/img/photos/WhatsApp Image 2026-05-13 at 19.37.24.jpeg"
+          alt="bright image1"
+        />
+
+        
+          <img id="img-W"
+
+          src="/img/photos/WhatsApp Image 2026-05-13 at 19.36.43.jpeg"
+          alt="bright image1"
+        />
+        
+      </div>
+
+
+          
+   <div className="icone">
+        <i id="i-6" className="ri-heart-line"></i>
+        <i id="i-7" className="ri-chat-ai-line"></i>
+        <i id="i-8" className="ri-exchange-funds-line"></i>
+        <i id="i-9" className="ri-send-ins-line"> </i>
+      </div>
+
+  
+    
       
 
 

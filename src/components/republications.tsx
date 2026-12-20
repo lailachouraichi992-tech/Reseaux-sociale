@@ -15,7 +15,9 @@ export default function Republications() {
     <i id="Last-icon" className="ri-notification-line"></i>
      <input className="First-input" type="text" placeholder="text" />
 
-        </div>
+</div>
+
+
 <div className="mid-section">
  
   
@@ -26,6 +28,9 @@ export default function Republications() {
   <Link className="link-D" to="/profil">  profil</Link>
 
 </div>
+
+
+
 
 <div className="section">
       

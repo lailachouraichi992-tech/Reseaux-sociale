@@ -28,7 +28,6 @@ body{
     margin-top: 50PX;
     margin-left: 30PX;
     margin-right: 30PX;
-
     box-shadow: grey 5PX  5PX;
     background-color: rgb(231, 228, 228);
     padding-top:30PX ;
@@ -78,14 +77,13 @@ body{
     text-align: center;
 }
 
-i{
+.icone-B{
 
     color: black;
-    display: inline-block;
-    margin-left: 60PX;
-    margin-bottom: 10PX;
-    margin-top: 70PX;
-    text-align: left;
+    padding-top: 10PX;
+    padding-bottom: 10PX;
+    float: left;
+    margin-left: 0PX;
 
 
 }
@@ -96,7 +94,7 @@ i{
 #BOX-1{
     
     width: 80PX;
-    height: 2500PX ;
+    height: 5500PX ;
     padding-top: 490PX;
     padding-bottom: 40PX;
     box-shadow: grey 5PX  5PX;
@@ -149,7 +147,7 @@ i{
 #Box{
 
     width: 1000PX;
-    height: 5000PX;
+    height: 6000PX;
     background-color: rgb(231, 228, 228);
     margin-left: 300PX;
     margin-right: 60PX;
@@ -194,6 +192,41 @@ p{
 
 
 
+#img-V{
+
+ 
+    width:  200PX;
+    height: 300PX;
+    border: solid 5PX  rgb(231, 203, 203);
+    border-radius: 40PX 50PX ;
+    display: inline-flex;
+    margin-top: 30PX;
+    margin-bottom: 50PX;
+    margin-left: 190PX;
+
+   
+   
+   
+
+}
+
+#img-W{
+
+ 
+    width:  200PX;
+    height: 300PX;
+    border: solid 5PX  rgb(231, 203, 203) ;
+    border-radius: 40PX 50PX ;
+    display: inline-flex;
+    margin-top: 30PX;
+    margin-bottom: 50PX;
+    margin-left: 190PX;
+
+   
+   
+   
+
+}
 
 
 .img-V{
