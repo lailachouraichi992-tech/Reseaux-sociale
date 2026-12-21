@@ -40,23 +40,22 @@ i{
 
 
 
-.menu{
+.mid-section{
        
     
-    width: 150PX;
-    height: 4200PX;
-    text-align: left;
-    float: inline-start;
-    margin: 70PX;
+    width: 50PX;
+    height: 100PX;
+    margin-top: 120PX;
     font-size: 30PX;
-    margin-top: 80PX;
-    margin-left: 30PX;
-    margin-right: 30PX;
     background-color: rgb(231, 228, 228);
     box-shadow: grey 5PX  5PX;
-    padding-top:300PX ;
-    padding-bottom:30PX ;
+    padding-top:90PX ;
+    padding-bottom:90PX ;
     gap: 90PX;
+     float: inline-end;
+    float: right;
+
+
 
 
 
@@ -65,14 +64,15 @@ i{
 
 #Section{
   
-    width: 1000PX;
-    height: 1000PX ;
+      width: 600PX;
+    height: 1400PX ;
     background-color: rgb(231, 228, 228);
     margin-right: 80PX;
     padding-bottom: 50PX;
-    margin-top: 90PX;
     box-shadow: grey 5PX 5PX 5PX 5PX;
     float: inline-end;
+    float: right;
+
 
 
 }

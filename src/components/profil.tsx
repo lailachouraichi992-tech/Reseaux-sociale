@@ -1,46 +1,8 @@
 import "../styles/profil.css";
 import { Link } from "react-router";
-import { useState } from "react";
-
 
 
 export default function Profil() {
-
-
-  // 📌 Données des posts
-  const [Images, setPosts] = useState([
-    { id: 1, Image: "/img/amie/homme-gai-tenant-icone-facebook_53876-71093.avif", likes: 0 },
-    { id: 2, Image: "/img/photos/photos/adorable-chaton-dans-pull-motif-coeur-roses-roses-bougies_1298956-2102.avif", likes: 0 },
-    { id: 3, Image: "/img/photos/photos/adorable-chaton-dans-pull-motif-coeur-roses-roses-bougies_1298956-2102.avif", likes: 0 },
-  ]);
-
-  // ❤️ LIKE
-  const LikeImage = (id) => {
-    const updatedImages = Images.map((post) =>
-      post.id === id ? { ...post, likes: post.likes + 0 } : post
-    );
-    setPosts(updatedImages);
-  };
-
-
-  // 💬 COMMENTAIRE
-  const CommenterImage = () => {
-    alert("Commenter Image");
-  };
-
-
-
-  // 🔁 PARTAGE
-  const  PartagerImage = () => {
-    alert("Partager Image ");
-  };
-
-
-
-
-
-
-
   return (
 
     <>
@@ -55,7 +17,6 @@ export default function Profil() {
     
     <i id="Last-icon" className="ri-notification-line"></i>
      <input className="First-input" type="text" placeholder="text" />
-
         </div>
 
 
@@ -142,26 +103,15 @@ export default function Profil() {
          
     
       
-   {/* 🔥 ICÔNES (UI + UX) */}
-            <div id="icone">
 
-            <i id="like-icon"
-               className="ri-heart-line"
-              onClick={LikeImage}
-            ></i>
+          
+   <div className="icone">
+        <i id="i-6" className="ri-heart-line"></i>
+        <i id="i-7" className="ri-chat-ai-line"></i>
+        <i id="i-8" className="ri-exchange-funds-line"></i>
+        <i id="i-9" className="ri-send-ins-line"> </i>
+      </div>
 
-            <i id="comment-icon"
-              className="ri-chat-ai-line"
-              onClick={CommenterImage}
-            ></i>
-
-           
-            <i id="send-icon"
-              className="ri-share-line"
-              onClick={PartagerImage}
-            ></i>
-
-          </div>
   
     </div>
 

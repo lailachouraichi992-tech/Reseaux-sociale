@@ -1,96 +1,404 @@
 import "../styles/accueil.css";
-import { Link } from "react-router-dom";
-import { useState } from "react";
+import { Link } from "react-router";
 
 export default function Accueil() {
+  return (
 
-  // 📌 Données des posts
-  const [posts, setPosts] = useState([
-    { id: 1, video: "/video/video1.mp4", likes: 0 },
-    { id: 2, video: "/video/video6.mp4", likes: 0 },
-    { id: 3, video: "/video/video3.mp4", likes: 0 },
-    { id: 4, video: "/video/video7.mp4", likes: 0 },
-  ]);
+    <>
 
-  // ❤️ LIKE
-  const likePost = (id) => {
-    const updatedPosts = posts.map((post) =>
-      post.id === id ? { ...post, likes: post.likes + 1 } : post
-    );
-    setPosts(updatedPosts);
-  };
+<body>
+  
 
-  // 💬 COMMENTAIRE
-  const CommentePost = () => {
-    alert("Commenter le post");
-  };
+<div className="right-section">
+    <i id="First-icon"  className="ri-threads-fill"></i> 
+    
+    <i id="Last-icon" className="ri-notification-line"></i>
+     <input className="First-input" type="text" placeholder="text" />
+
+</div>
+
 
  
-  //  🔁 PARTAGE
-  const sendPost = () => {
-    alert("Partager le post");
-  };
+   
+      <div className="mid-section">
+        <Link to="/accueil">
+          <i className="ri-home-line"></i>
+        </Link>
+        <br />
 
-  return (
+        <Link to="/communaute">
+          <i className="ri-group-line"></i>
+        </Link>
+        <br />
+
+        <Link to="/message">
+          <i className="ri-chat-2-line"></i>
+        </Link>
+        <br />
+
+        <Link to="/notifications">
+          <i className="ri-notification-line"></i>
+        </Link>
+        <br />
+
+        <Link to="/profil">
+          <i className="ri-user-line"></i>
+        </Link>
+        <br />
+      </div>
+
+
+
+
+<div className="section">
+      
     <div>
+      <img className="img-A"
+        src="/img/amie/homme-gai-tenant-icone-facebook_53876-71093.avif"
+        alt="bright image1"
+        />
 
-      {/* 🔝 HEADER */}
-      <div className="right-section">
-        <i id="icon-1"  className="ri-threads-fill"></i>
-        <i id="icon-2" className="ri-notification-line"></i>
-        <input className="First-input" type="text" placeholder="Rechercher..." />
+
+  
+    </div>
+    
+    <div>
+      
+       <h3 className="first-title"> <b>CHOURAICHI LAILA</b></h3>
+      
+    </div>
+
+      <div className="continer-L">
+
+        <video className="first-Video"  controls>
+        <source src="/video/video1.mp4" type="video/mp4"></source>
+        
+          </video>  
       </div>
 
-      {/* 📌 MENU */}
-      <div className="menu">
-        <Link to="/accueil"> <i className="ri-home-line"></i> </Link> <br />
-        <Link to="/communaute"> <i className="ri-group-line"></i> </Link> <br />
-        <Link to="/message"> <i className="ri-chat-2-line"></i> </Link> <br />
-        <Link to="/notifications">  <i className="ri-notification-line"></i> </Link> <br />
-        <Link to="/profil"> <i className="ri-user-line"></i> </Link> <br />
+
+          
+   <div className="icone">
+        <i id="i-6" className="ri-heart-line"></i>
+        <i id="i-7" className="ri-chat-ai-line"></i>
+        <i id="i-8" className="ri-exchange-funds-line"></i>
+        <i id="i-9" className="ri-send-ins-line"> </i>
       </div>
 
-      {/* 📱 POSTS */}
-      {posts.map((post) => (
-        <div id="Section" key={post.id}>
+  </div>
 
-          <img
-            className="img-A"
-            src="/img/amie/homme-gai-tenant-icone-facebook_53876-71093.avif"
-            alt="profil"
-          />
+        
 
-          <h3 className="first-title">CHOURAICHI LAILA</h3>
 
-          <video className="first-Video" controls>
-            <source src={post.video} type="video/mp4" />
-          </video>
 
-          {/* 🔥 ICÔNES (UI + UX) */}
-          <div id="icone">
 
-            <i id="like-icon"
-              className="ri-heart-line"
-              onClick={() => likePost(post.id)}
-            ></i>
-            <span>{post.likes}</span>
 
-            <i id="comment-icon"
-              className="ri-chat-ai-line"
-              onClick={CommentePost}
-            ></i>
+
+<div className="section">
+      
+    <div>
+      <img className="img-A"
+        src="/img/amie/homme-gai-tenant-icone-facebook_53876-71093.avif"
+        alt="bright image1"
+        />
+    </div>
+    
+    <div>
+      
+       <h3 className="first-title"> <b>CHOURAICHI LAILA</b></h3>
+      
+    </div>
+
+      <div className="continer-L">
 
        
-            <i id="send-icon"
-              className="ri-share-line"
-              onClick={sendPost}
-            ></i>
+        <video className="first-Video"  controls>
+        <source src="/video/video2.mp4" type="video/mp4"></source>
+        
+          </video>
+      </div>
 
-          </div>
+  
 
-        </div>
-      ))}
+          
+   <div className="icone">
+        <i id="i-6" className="ri-heart-line"></i>
+        <i id="i-7" className="ri-chat-ai-line"></i>
+        <i id="i-8" className="ri-exchange-funds-line"></i>
+        <i id="i-9" className="ri-send-ins-line"> </i>
+      </div>
 
+      
+  </div>
+
+
+
+
+
+
+  
+<div className="section">
+      
+    <div>
+      <img className="img-A"
+        src="/img/amie/homme-gai-tenant-icone-facebook_53876-71093.avif"
+        alt="bright image1"
+        />
     </div>
+    
+    <div>
+      
+       <h3 className="first-title"> <b>CHOURAICHI LAILA</b></h3>
+      
+    </div>
+
+      <div className="continer-L">
+
+        <video className="first-Video"  controls>
+        <source src="/video/video3.mp4" type="video/mp4"></source>
+        
+          </video>  
+      </div>
+
+ 
+
+          
+   <div className="icone">
+        <i id="i-6" className="ri-heart-line"></i>
+        <i id="i-7" className="ri-chat-ai-line"></i>
+        <i id="i-8" className="ri-exchange-funds-line"></i>
+        <i id="i-9" className="ri-send-ins-line"> </i>
+      </div>
+
+  </div>
+
+
+
+
+
+
+
+
+  
+<div className="section">
+      
+    <div>
+      <img className="img-A"
+        src="/img/amie/homme-gai-tenant-icone-facebook_53876-71093.avif"
+        alt="bright image1"
+        />
+    </div>
+    
+    <div>
+      
+       <h3 className="first-title"> <b>CHOURAICHI LAILA</b></h3>
+      
+    </div>
+
+      <div className="continer-L">
+
+      
+        <video className="first-Video"  controls>
+        <source src="/video/video4.mp4" type="video/mp4"></source>
+        
+          </video>
+      </div>
+
+
+          
+   <div className="icone">
+        <i id="i-6" className="ri-heart-line"></i>
+        <i id="i-7" className="ri-chat-ai-line"></i>
+        <i id="i-8" className="ri-exchange-funds-line"></i>
+        <i id="i-9" className="ri-send-ins-line"> </i>
+      </div>
+
+  </div>
+
+  
+<div className="section">
+      
+    <div>
+      <img className="img-A"
+        src="/img/amie/homme-gai-tenant-icone-facebook_53876-71093.avif"
+        alt="bright image1"
+        />
+    </div>
+    
+    <div>
+      
+       <h3 className="first-title"> <b>CHOURAICHI LAILA</b></h3>
+      
+    </div>
+
+      <div className="continer-L">
+        <video className="first-Video"  controls>
+        <source src="/video/video5.mp4" type="video/mp4"></source>
+        
+          </video>  
+      </div>
+
+ 
+          
+   <div className="icone">
+        <i id="i-6" className="ri-heart-line"></i>
+        <i id="i-7" className="ri-chat-ai-line"></i>
+        <i id="i-8" className="ri-exchange-funds-line"></i>
+        <i id="i-9" className="ri-send-ins-line"> </i>
+      </div>
+  </div>
+
+  
+<div className="section">
+      
+    <div>
+      <img className="img-A"
+        src="/img/amie/homme-gai-tenant-icone-facebook_53876-71093.avif"
+        alt="bright image1"
+        />
+    </div>
+    
+    <div>
+      
+       <h3 className="first-title"> <b>CHOURAICHI LAILA</b></h3>
+      
+    </div>
+
+      <div className="continer-L">
+
+       
+       
+        <video className="first-Video"  controls>
+        <source src="/video/video6.mp4" type="video/mp4"></source>
+       
+          </video>
+      </div>
+
+
+          
+          
+   <div className="icone">
+        <i id="i-6" className="ri-heart-line"></i>
+        <i id="i-7" className="ri-chat-ai-line"></i>
+        <i id="i-8" className="ri-exchange-funds-line"></i>
+        <i id="i-9" className="ri-send-ins-line"> </i>
+      </div>
+
+  </div>
+
+  
+<div className="section">
+      
+    <div>
+      <img className="img-A"
+        src="/img/amie/homme-gai-tenant-icone-facebook_53876-71093.avif"
+        alt="bright image1"
+        />
+    </div>
+    
+    <div>
+      
+       <h3 className="first-title"> <b>CHOURAICHI LAILA</b></h3>
+      
+    </div>
+
+      <div className="continer-L">
+
+       
+      <video className="first-Video"  controls>
+        <source src="/video/video8.mp4" type="video/mp4"></source>
+       
+          </video>  
+      </div>
+
+
+          
+   <div className="icone">
+        <i id="i-6" className="ri-heart-line"></i>
+        <i id="i-7" className="ri-chat-ai-line"></i>
+        <i id="i-8" className="ri-exchange-funds-line"></i>
+        <i id="i-9" className="ri-send-ins-line"> </i>
+      </div>
+
+      
+  </div>
+        
+
+<div className="section">
+      
+    <div>
+      <img className="img-A"
+        src="/img/amie/homme-gai-tenant-icone-facebook_53876-71093.avif"
+        alt="bright image1"
+        />
+    </div>
+    
+    <div>
+      
+       <h3 className="first-title"> <b>CHOURAICHI LAILA</b></h3>
+      
+    </div>
+
+      <div className="continer-L">
+
+
+  
+        <video className="first-Video"  controls>
+        <source src="/video/video9.mp4" type="video/mp4"></source>
+        
+          </video>
+      </div>
+
+   
+
+          
+   <div className="icone">
+        <i id="i-6" className="ri-heart-line"></i>
+        <i id="i-7" className="ri-chat-ai-line"></i>
+        <i id="i-8" className="ri-exchange-funds-line"></i>
+        <i id="i-9" className="ri-send-ins-line"> </i>
+      </div>
+
+  </div>
+        
+
+<div className="section">
+      
+    <div>
+      <img className="img-A"
+        src="/img/amie/homme-gai-tenant-icone-facebook_53876-71093.avif"
+        alt="bright image1"
+        />
+    </div>
+    
+    <div>
+      
+       <h3 className="first-title"> <b>CHOURAICHI LAILA</b></h3>
+      
+    </div>
+
+      <div className="continer-L">
+
+         
+      <video className="first-Video"  controls>
+        <source src="/video\video11.mp4" type="video/mp4"></source>
+        
+          </video> 
+      </div>
+
+
+          
+   <div className="icone">
+        <i id="i-6" className="ri-heart-line"></i>
+        <i id="i-7" className="ri-chat-ai-line"></i>
+        <i id="i-8" className="ri-exchange-funds-line"></i>
+        <i id="i-9" className="ri-send-ins-line"> </i>
+      </div>
+
+  </div>
+        
+</body>
+
+    </>
   );
 }
