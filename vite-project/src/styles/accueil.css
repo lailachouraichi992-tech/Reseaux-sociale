@@ -1,0 +1,365 @@
+
+body{
+
+    background-color: rgb(56, 54, 54);
+}
+
+#First-icon{
+
+    color: BLACK;
+    float: left;
+    margin-left: 20PX;
+    margin-bottom: 30PX;
+
+}
+
+
+#Last-icon{
+
+    color: BLACK;
+    display: inline-block;
+    margin-left: 60PX;
+    margin-bottom: 30PX;
+
+}
+
+
+Link{
+
+    color: black;
+    display: inline-block;
+    Text-align: center;
+    Padding-top: 20PX;
+    PAdding-left: 30PX;
+    
+}
+
+
+
+.right-section{
+       
+  
+    width: 500PX;
+    height: 50PX;
+    padding: 40PX;
+    color: black;
+    column-count: initial;
+    font-size: 30PX;
+    box-shadow:  grey 5PX 5PX 5PX 5PX;
+    background-color: rgb(231, 228, 228);
+    margin-left: 150PX;
+
+    
+    
+}
+
+
+
+
+
+
+#First-Section{
+  
+    width: 150PX;
+    height: 2610PX;
+    background-color: rgb(231, 228, 228);
+    padding-bottom: 50PX;
+    box-shadow: grey 5PX 5PX 5PX 5PX;
+    margin-top: 50PX;
+    margin-left: 0PX;
+    float: left;
+    margin-left: 0PX;
+
+
+
+}
+
+
+
+.Section{
+
+   
+    width: 1000PX;
+    height: 2700PX ;
+    background-color: rgb(231, 228, 228);
+    padding-bottom: 50PX;
+    box-shadow: grey 5PX 5PX 5PX 5PX;
+    margin-top: 50PX;
+    margin-right: 2PX;
+    float: right;
+       
+
+
+
+       
+
+}
+
+
+#icon-1{
+
+    display: inline-flex;
+    float: left;
+    float: inline-start;
+    margin-left: 40PX  ;
+    margin-top: 10PX;
+    color: rgb(56, 54, 54);
+
+
+}
+
+#icon-2{
+
+    display: inline-flex;
+    float: right;
+    float: inline-end;
+    margin-right: 60PX;
+    padding-bottom:30PX ;
+    margin-top: 10PX;
+    color: rgb(56, 54, 54);
+
+
+
+
+
+}
+
+
+.First-input{
+
+    display: inline-flex;
+    padding-left:80PX ;
+    margin-right: 90PX;
+    border: black 2PX solid;
+    padding-bottom:30PX ;
+    margin-top: 10PX;
+    
+    
+    
+
+}
+
+.First-input{
+    display: inline-flex;
+    padding-left:200PX ;
+    padding-right:200PX ;
+    margin-left:100PX ;
+    float: right;
+    margin-right: 200PX;
+    color: black;
+    text-align: center;
+}
+
+
+
+.link-D{
+   
+    color: rgb(56, 54, 54);
+    text-align: center;
+    margin-top: 30PX;
+    padding-left: 30PX;
+    padding-right: 30PX;
+    background-attachment: fixed;
+   
+
+}
+
+
+
+
+
+
+
+.img-A{
+
+
+    width: 50PX ;
+    height: 50PX ;
+    border: black solid 3PX;
+    border-radius: 50%;
+    float: left;
+    margin-left: 40PX;
+    margin-top: 60PX;
+    margin-bottom: 70PX;
+
+}
+
+
+.section{
+
+    width: 900PX;
+    height: 1300PX ;
+    margin-left: 380PX;
+    margin-right: 60PX;
+    margin-top: 90PX;
+    margin-bottom: 90PX;
+    box-shadow: grey 5PX 5PX 5PX 5PX;
+    background-color: rgb(231, 228, 228);
+    float: inline-end;
+    float: right;
+
+
+       
+
+}
+#first-title{
+        
+    color: rgb(138, 41, 41);
+    font-size: 20PX;
+    float: left;
+    margin-left: 40PX;
+    margin-top: 90PX;
+    margin-bottom: 0PX;
+
+
+    
+}
+
+.first-Video{
+    
+    width:  270PX;
+    height: 600PX;
+    border: black solid 3PX;
+    border-radius: 40PX 50PX ;
+    margin-top: 10PX;
+    padding-left: 30PX;
+    margin-left: 90PX;
+    margin-bottom: 30PX;
+    margin-left: 60PX;
+
+
+
+}
+
+#i-6{
+   
+  color: black;
+  font-size: 30PX;
+  margin-top: 10PX;
+  display: inline-flex;
+  margin-left: 380PX;
+
+
+}
+
+
+
+#i-7{
+ 
+  color: black;
+  font-size: 30PX;
+  margin-top: 10PX;
+  display: inline-flex;
+  margin-left: 380PX;
+
+
+    
+}
+
+
+
+#i-8{
+   
+  
+  color: black;
+  font-size: 30PX;
+  margin-top: 10PX;
+  display: inline-flex;
+  margin-left: 380PX;
+
+
+
+   
+
+}
+
+
+
+#i-9{
+   
+ 
+  color: rgb(233, 117, 117);
+  font-size: 30PX;
+  margin-top: 10PX;
+  display: inline-flex;
+  margin-left: 380PX;
+
+
+
+}
+
+
+#share-icon{
+  
+    float: left;
+    margin-top: 5PX;
+    font-size: 25PX;
+   color: black;
+    margin-left: 40PX;
+
+    
+
+}
+
+
+
+#comment-icon{
+  
+    float: left;
+    margin-top: 5PX;
+    font-size: 25PX;
+   color: black;
+    margin-left: 40PX;
+    
+
+}
+
+
+
+#like-icon{
+  
+    float: left;
+    margin-top: 5PX;
+    font-size: 25PX;
+    color: black;
+    margin-left: 40PX;
+    
+
+}
+
+
+#send-icon{
+  
+    float: left;
+    margin-top: 5PX;
+    font-size: 25PX;
+   color: black;
+    margin-left: 40PX;
+
+}
+
+
+
+
+
+
+
+
+.img-A{
+    
+    width:  270PX;
+    height: 600PX;
+    border: black solid 3PX;
+    border-radius: 40PX 50PX ;
+    margin-bottom: 30PX;
+    margin-left: 60PX;
+    margin-top: 10PX;
+
+
+
+
+}
+
+
+
+
