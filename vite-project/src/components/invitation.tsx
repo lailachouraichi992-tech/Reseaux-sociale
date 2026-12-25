@@ -24,7 +24,11 @@ export default function invitation() {
    
    
   <Link className="icone-B" to="/accueil"> <i className="ri-home-line"></i> </Link> <br />
+<<<<<<< HEAD
   <Link className="icone-B" to="/communaute"> <i className="ri-group-line"></i> </Link> <br />
+=======
+  <Link className="icone-B" to="/communautes"> <i className="ri-group-line"></i> </Link> <br />
+>>>>>>> origin/master
   <Link className="icone-B" to="/message"> <i className="ri-chat-2-line"></i> </Link> <br />
   <Link className="icone-B" to="/notifications">  <i className="ri-notification-line"></i> </Link> <br />
   <Link className="icone-B" to="/profil"> <i className="ri-user-line"></i> </Link> <br />

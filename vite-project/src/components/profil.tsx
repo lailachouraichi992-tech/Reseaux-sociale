@@ -20,12 +20,21 @@ export default function Profil() {
 
 <div className="section-Z">
  
+<<<<<<< HEAD
     <Link to="/accueil"> <i id="icone-C" className="ri-home-line"></i> </Link> <br /> <br />
     <Link to="/communaute"> <i id="icone-C" className="ri-group-line"></i> </Link> <br /> <br />
     <Link to="/message"> <i id="icone-C" className="ri-chat-2-line"></i> </Link> <br /> <br />
     <Link to="/notifications">  <i id="icone-C" className="ri-notification-line"></i> </Link> <br /> <br />
     <Link to="/profil"> <i id="icone-C" className="ri-user-line"></i> </Link> <br /> <br />
   
+=======
+        <Link to="/accueil"> <i id="icone-C" className="ri-home-line"></i> </Link> <br />
+        <Link to="/communautes"> <i id="icone-C" className="ri-group-line"></i> </Link> <br />
+        <Link to="/message"> <i id="icone-C" className="ri-chat-2-line"></i> </Link> <br />
+        <Link to="/notifications">  <i id="icone-C" className="ri-notification-line"></i> </Link> <br />
+        <Link to="/profil"> <i id="icone-C"  className="ri-user-line"></i> </Link> <br />
+     
+>>>>>>> origin/master
   </div>
 
 

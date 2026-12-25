@@ -4,6 +4,7 @@ body{
     background-color: rgb(56, 54, 54);
 }
 
+<<<<<<< HEAD
 
 #right-section{
        
@@ -22,6 +23,8 @@ body{
     
 }
 
+=======
+>>>>>>> origin/master
 #First-icon{
 
     display: inline-flex;
@@ -78,7 +81,10 @@ body{
     margin-top: 10PX;
     padding-top:30PX ;
     padding-bottom:30PX ;
+<<<<<<< HEAD
     FLOAT: inline-start;
+=======
+>>>>>>> origin/master
 
 
 
@@ -86,6 +92,7 @@ body{
 }
 
 
+<<<<<<< HEAD
 i{
 
     COLOR: black;
@@ -93,11 +100,21 @@ i{
     margin-left: 20PX;
     margin-right: 30PX;
     font-size: 40PX;
+=======
+
+#icone-C{
+
+    COLOR: black;
+    float: center;
+    padding-left: 10PX;
+    padding-right: 30PX;
+>>>>>>> origin/master
 
 
 }
 
 
+<<<<<<< HEAD
 
 
 .Section-Y{
@@ -116,12 +133,31 @@ i{
     Padding-Top: 100PX;
     
 
+=======
+.Section-Y{
+    
+    width: 80PX;
+    height: 700PX ;
+    padding-top: 90PX;
+    padding-bottom: 40PX;
+    box-shadow: grey 5PX  5PX;
+    font-size: 30PX;
+    margin-top: 180PX;
+    margin-bottom: 70PX;
+    padding-left: 30PX;
+    float: inline-start;
+
+    padding-right: 10PX;
+    background-color: rgb(231, 228, 228);
+    margin-left: none ;
+>>>>>>> origin/master
 
 }
 
 
 .Section-A{
   
+<<<<<<< HEAD
     width: 800PX;
     height: 1100PX ;
     background-color: rgb(231, 228, 228);
@@ -137,6 +173,15 @@ i{
     float: inline-end;
 
 
+=======
+    width: 1000PX;
+    height: 760PX ;
+    background-color: rgb(231, 228, 228);
+    box-shadow: grey 5PX 5PX 5PX 5PX;
+    float: inline-end;
+    float: right;
+    margin-right: 160PX;
+>>>>>>> origin/master
 
 
 }
@@ -145,6 +190,7 @@ i{
 .first-button{
 
     display: inline-flex;
+<<<<<<< HEAD
     float: inline-start;
     margin-left: 100PX;
     float: left;
@@ -159,6 +205,27 @@ i{
     float: right;
     margin-top: 6PX;
     MARGIN-RIGHT: 150PX;
+=======
+            float: inline-start;
+        margin-left: 180PX;
+        
+
+
+    float: left;
+    margin-top: 6PX;
+  
+    
+    
+
+}
+
+.Second-button{
+    display: inline-flex;
+        float: inline-end;
+            float: right;
+
+            margin-top: 6PX;
+>>>>>>> origin/master
 
 
     
@@ -250,11 +317,17 @@ i{
 
    hr{
        
+<<<<<<< HEAD
       COLOR: BLACK;
       width:50PX;
       max-width: 100%;
       max-height: 500%;
       height: 2px;   
+=======
+      width:700PX;
+      height: 6px;   
+      background: rgb(226, 71, 71); 
+>>>>>>> origin/master
       margin-top: 50PX;
       margin-bottom: 50PX;
 

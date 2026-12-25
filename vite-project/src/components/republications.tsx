@@ -21,7 +21,11 @@ export default function Republications() {
 <div className="mid-section">
  
      <Link to="/accueil"> <i id="icone-C" className="ri-home-line"></i> </Link> <br />
+<<<<<<< HEAD
         <Link to="/communaute"> <i id="icone-C" className="ri-group-line"></i> </Link> <br />
+=======
+        <Link to="/communautes"> <i id="icone-C" className="ri-group-line"></i> </Link> <br />
+>>>>>>> origin/master
         <Link to="/message"> <i id="icone-C" className="ri-chat-2-line"></i> </Link> <br />
         <Link to="/notifications">  <i id="icone-C" className="ri-notification-line"></i> </Link> <br />
         <Link to="/profil"> <i id="icone-C"  className="ri-user-line"></i> </Link> <br />

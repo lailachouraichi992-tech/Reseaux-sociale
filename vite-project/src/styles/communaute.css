@@ -111,6 +111,7 @@ body{
 
 
 .section-J{
+<<<<<<< HEAD
 
     width: 150PX;
     height: 2610PX;
@@ -120,11 +121,30 @@ body{
     margin-top: 50PX;
     margin-left: 20PX;
     float: left;
+=======
+    
+    width: 150PX;
+    height: 1000PX;
+    margin-top: 90PX;
+    margin-left: 5PX;
+    font-size: 30PX;
+    background-color: rgb(231, 228, 228);
+    box-shadow:grey 5PX 5PX 5PX 5PX;
+    padding-top: 5PX ;
+    padding-bottom: 90PX ;
+    gap: 90PX;
+    float: inline-start;
+    float: left;
+
+
+
+>>>>>>> origin/master
 }
 
 
 .Section-K{
 
+<<<<<<< HEAD
    
     width: 1000PX;
     height: 2700PX ;
@@ -135,6 +155,16 @@ body{
     margin-right: 80PX;
     float: right;
        
+=======
+    width: 1000PX;
+    height: 1000PX ;
+    background-color: rgb(231, 228, 228);
+    margin-right: 80PX;
+    padding-bottom: 50PX;
+    box-shadow: grey 5PX 5PX 5PX 5PX;
+    float: inline-start;
+    float: left;
+>>>>>>> origin/master
 
 
 

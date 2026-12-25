@@ -46,7 +46,11 @@ Link{
     column-count: initial;
     font-size: 30PX;
     box-shadow:  grey 5PX 5PX 5PX 5PX;
+<<<<<<< HEAD
     background-color: rgb(231, 228, 228);
+=======
+    background-color: rgb(100, 35, 35);
+>>>>>>> origin/master
     margin-left: 150PX;
 
     
@@ -54,6 +58,7 @@ Link{
 }
 
 
+<<<<<<< HEAD
 
 
 
@@ -71,10 +76,26 @@ Link{
     margin-left: 0PX;
 
 
+=======
+#First-Section{
+    
+    width: 150PX;
+    height: 12200PX;
+    margin-top: 90PX;
+    font-size: 30PX;
+    background-color: rgb(231, 228, 228);
+    box-shadow:grey 5PX 5PX 5PX 5PX;
+    padding-top:70PX ;
+    padding-bottom:90PX ;
+    gap: 90PX;
+    float: inline-Start;
+    float: left;
+>>>>>>> origin/master
 
 }
 
 
+<<<<<<< HEAD
 
 .Section{
 
@@ -96,6 +117,25 @@ Link{
 }
 
 
+=======
+#Section{
+  
+      width: 600PX;
+    height: 1400PX ;
+    background-color: rgb(231, 228, 228);
+    margin-right: 80PX;
+    padding-bottom: 50PX;
+    box-shadow: grey 5PX 5PX 5PX 5PX;
+    float: inline-end;
+    float: right;
+
+
+
+}
+
+
+
+>>>>>>> origin/master
 #icon-1{
 
     display: inline-flex;
@@ -185,7 +225,11 @@ Link{
 }
 
 
+<<<<<<< HEAD
 .section{
+=======
+#section{
+>>>>>>> origin/master
 
     width: 900PX;
     height: 1300PX ;
@@ -195,8 +239,11 @@ Link{
     margin-bottom: 90PX;
     box-shadow: grey 5PX 5PX 5PX 5PX;
     background-color: rgb(231, 228, 228);
+<<<<<<< HEAD
     float: inline-end;
     float: right;
+=======
+>>>>>>> origin/master
 
 
        

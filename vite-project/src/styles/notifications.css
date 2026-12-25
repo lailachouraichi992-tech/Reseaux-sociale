@@ -73,6 +73,7 @@ body{
 
 
 
+<<<<<<< HEAD
 #icone-C{
 
     color: rgb(212, 26, 26);
@@ -82,6 +83,16 @@ body{
     padding-right: 30PX;
     Padding-top: 100PX;
     Padding-bottom: 30PX;
+=======
+#BOX-C{
+    color: black;
+    text-align: center;
+    margin-top: 30PX;
+    padding-left: 30PX;
+    padding-right: 30PX;
+    padding-top: 200PX;
+    background-attachment: fixed;
+>>>>>>> origin/master
 }
 
 
@@ -90,6 +101,7 @@ body{
     
     width: 150PX;
     height: 2610PX;
+<<<<<<< HEAD
     background-color: rgb(231, 228, 228);
     padding-bottom: 50PX;
     box-shadow: grey 5PX 5PX 5PX 5PX;
@@ -97,6 +109,14 @@ body{
     margin-left: 20PX;
     float: left;
    
+=======
+    font-size: 30PX;
+    background-color: rgb(231, 228, 228);
+    box-shadow: grey 5PX  5PX;
+    margin-top: 100PX;
+    padding-top: 100PX;
+    float: left;
+>>>>>>> origin/master
 }
 
 
@@ -108,10 +128,16 @@ body{
     background-color: rgb(231, 228, 228);
     padding-bottom: 50PX;
     box-shadow: grey 5PX 5PX 5PX 5PX;
+<<<<<<< HEAD
     margin-top: 50PX;
     margin-right: 80PX;
   
     float: right;
+=======
+    margin-right: 80PX;
+    text-align: right;
+    margin-top: 80PX;
+>>>>>>> origin/master
        
 
 }
